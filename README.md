@@ -35,10 +35,10 @@ This section is automatically updated by the build workflow on each run.
 | MVDSV | 1.11 | 2025-02-27 | [release](https://github.com/QW-Group/mvdsv/releases/tag/1.11) |
 | KTX | 1.47 | 2026-05-16 | [release](https://github.com/QW-Group/ktx/releases/tag/1.47) |
 | QWFWD | 1.30 | 2025-02-25 | [release](https://github.com/QW-Group/qwfwd/releases/tag/1.30) |
-| QTV | 328eca71d57f | 2026-12-20 | [commit](https://github.com/QW-Group/qtv/commit/328eca71d57f1212f07b7764b0b661880f171f66) |
+| QTV | de5732e15ec0 | 2026-12-28 | [commit](https://github.com/QW-Group/qtv/commit/de5732e15ec06ccff149c7979063928b3e4b0ee4) |
 | nQuake distfiles | snapshot | 2026-12-06 | [release](https://github.com/nQuake/distfiles/releases/tag/snapshot) |
 
-Last refreshed (UTC): 2026-12-21T10:06:36Z
+Last refreshed (UTC): 2026-12-28T10:52:45Z
 <!-- END AUTO-UPDATED UPSTREAM STATUS -->
 
 ## What the workflow does
